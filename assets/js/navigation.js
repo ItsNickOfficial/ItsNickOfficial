@@ -123,6 +123,17 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
 
+    // Guides section highlights the "Οδηγοί" link while it is on screen
+    const guidesSection = document.getElementById("guides");
+
+    if (
+      guidesSection &&
+      guidesSection.offsetTop <= scrollPosition &&
+      scrollPosition < guidesSection.offsetTop + guidesSection.offsetHeight
+    ) {
+      activeHref = "#guides";
+    }
+
     // Contact section belongs to the contact navigation
     const contactSection = document.getElementById("contact");
 
