@@ -232,3 +232,6 @@
     transition: none;
   }
 }
+
+.testimonials-carousel__arrow .arrow,
+.testimonials-carousel__arrow .arrow--left { margin: 0; }

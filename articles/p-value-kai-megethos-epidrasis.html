@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Τι σημαίνει το p-value και γιατί χρειάζεσαι και το μέγεθος επίδρασης | Academic Help</title>
+  <meta name="description" content="Τι σημαίνει πραγματικά το p-value, τι δεν σημαίνει, και πώς το μέγεθος επίδρασης (Cohen's d, η², r) και το διάστημα εμπιστοσύνης συμπληρώνουν την ερμηνεία. Με υποθετικό παράδειγμα και πρότυπο αναφοράς.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://academic-help.net/articles/p-value-kai-megethos-epidrasis">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Academic Help">
+  <meta property="og:locale" content="el_GR">
+  <meta property="og:title" content="Τι σημαίνει το p-value και γιατί χρειάζεσαι και το μέγεθος επίδρασης">
+  <meta property="og:description" content="Πρακτικός οδηγός ερμηνείας του p-value με μέγεθος επίδρασης, διάστημα εμπιστοσύνης και σωστή αναφορά αποτελεσμάτων.">
+  <meta property="og:url" content="https://academic-help.net/articles/p-value-kai-megethos-epidrasis">
+  <meta property="og:image" content="https://academic-help.net/MainPageLogo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/MainPageLogo.png" type="image/png">
+  <link rel="stylesheet" href="/assets/css/navigation.css">
+    <link rel="stylesheet" href="/assets/css/arrows.css">
+  <link rel="stylesheet" href="/assets/css/footer.css">
+  <link rel="stylesheet" href="/assets/css/article-reading.css">
+  <script src="/assets/js/navigation.js" defer></script>
+  <script src="/assets/js/article-toc.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://academic-help.net/articles/p-value-kai-megethos-epidrasis#article",
+      "headline": "Πώς διαβάζω το p-value και το μέγεθος επίδρασης;",
+      "description": "Τι σημαίνει πραγματικά το p-value, τι δεν σημαίνει, και πώς το μέγεθος επίδρασης (Cohen's d, η², r) και το διάστημα εμπιστοσύνης συμπληρώνουν την ερμηνεία. Με υποθετικό παράδειγμα και πρότυπο αναφοράς.",
+      "inLanguage": "el-GR",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-11-28",
+      "author": {
+        "@id": "https://academic-help.net/#organization"
+      },
+      "publisher": {
+        "@id": "https://academic-help.net/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://academic-help.net/articles/p-value-kai-megethos-epidrasis#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://academic-help.net/articles/p-value-kai-megethos-epidrasis#webpage",
+      "url": "https://academic-help.net/articles/p-value-kai-megethos-epidrasis",
+      "name": "Τι σημαίνει το p-value και γιατί χρειάζεσαι και το μέγεθος επίδρασης | Academic Help",
+      "inLanguage": "el-GR",
+      "isPartOf": {
+        "@id": "https://academic-help.net/#website"
+      },
+      "about": {
+        "@id": "https://academic-help.net/articles/p-value-kai-megethos-epidrasis#article"
+      },
+      "breadcrumb": {
+        "@id": "https://academic-help.net/articles/p-value-kai-megethos-epidrasis#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://academic-help.net/articles/p-value-kai-megethos-epidrasis#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Αρχική",
+          "item": "https://academic-help.net/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Οδηγοί",
+          "item": "https://academic-help.net/articles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "p-value και μέγεθος επίδρασης",
+          "item": "https://academic-help.net/articles/p-value-kai-megethos-epidrasis"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="reading-page reading-page--clean">
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
+  <a class="reading-skip" href="#main-content">Μετάβαση στο άρθρο</a>
+  <nav class="site-nav" aria-label="Κύρια πλοήγηση">
+    <div class="site-nav__inner">
+      <a class="site-nav__brand" href="/" aria-label="Academic Help - Αρχική"><span class="site-nav__brand-text">academic<span>help</span></span></a>
+      <button class="site-nav__toggle" type="button" aria-label="Άνοιγμα μενού" aria-expanded="false" aria-controls="primary-links"><span></span><span></span><span></span></button>
+      <div class="site-nav__links" id="primary-links">
+        <a class="site-nav__link" href="/">Αρχική</a>
+        <a class="site-nav__link" href="/#services">Υπηρεσίες</a>
+        <a class="site-nav__link is-current" href="/articles">Οδηγοί</a>
+        <a class="site-nav__link" href="/#footer-contact">Επικοινωνία</a>
+        <a class="site-nav__cta" href="/#contact">Πάρε προσφορά</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <header class="reading-hero">
+      <div class="reading-shell">
+        <div class="reading-masthead"><span>ACADEMIC HELP / JOURNAL</span><span>RESEARCH NOTES / INTERPRETATION</span></div>
+        <nav class="reading-breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Αρχική</a><span aria-hidden="true">/</span><a href="/articles">Οδηγοί</a><span aria-hidden="true">/</span><span aria-current="page">p-value και μέγεθος επίδρασης</span>
+        </nav>
+        <div class="reading-hero-layout">
+          <div class="reading-hero-copy">
+            <h1>Πώς διαβάζω το <em>p-value;</em><span>Και γιατί δεν αρκεί μόνο του</span></h1>
+            <p class="reading-deck">Το «p &lt; .05» είναι το πιο γνωστό και το πιο παρεξηγημένο νούμερο της στατιστικής. Δες τι ακριβώς λέει, τι δεν λέει και τι πρέπει να το συνοδεύει στην εργασία σου.</p>
+            <div class="reading-byline"><span>6 λεπτά ανάγνωσης</span></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="reading-shell reading-main-layout">
+      <details class="reading-toc-mobile">
+        <summary>Σε αυτόν τον οδηγό</summary>
+        <nav class="reading-toc" aria-label="Περιεχόμενα άρθρου">
+            <a href="#quick-answer">Η σύντομη απάντηση</a>
+            <a href="#what-it-is">Τι είναι το p-value</a>
+            <a href="#misreadings">Παρανοήσεις</a>
+            <a href="#effect-size">Μέγεθος επίδρασης</a>
+            <a href="#example">Παράδειγμα</a>
+            <a href="#reporting">Πώς το αναφέρω</a>
+            <a href="#questions">Συχνές ερωτήσεις</a>
+            <a href="#sources">Πηγές</a>
+          </nav>
+      </details>
+      <aside class="reading-sidebar" aria-label="Περιεχόμενα άρθρου">
+        <div class="reading-sidebar-sticky">
+          <p class="reading-sidebar-label">ΣΕ ΑΥΤΟΝ ΤΟΝ ΟΔΗΓΟ</p>
+          <nav class="reading-toc">
+            <a href="#quick-answer">Η σύντομη απάντηση</a>
+            <a href="#what-it-is">Τι είναι το p-value</a>
+            <a href="#misreadings">Παρανοήσεις</a>
+            <a href="#effect-size">Μέγεθος επίδρασης</a>
+            <a href="#example">Παράδειγμα</a>
+            <a href="#reporting">Πώς το αναφέρω</a>
+            <a href="#questions">Συχνές ερωτήσεις</a>
+            <a href="#sources">Πηγές</a>
+          </nav>
+        </div>
+      </aside>
+
+      <article class="reading-article" aria-label="Τι σημαίνει το p-value και γιατί χρειάζεσαι και το μέγεθος επίδρασης">
+        <section id="quick-answer" class="reading-section">
+          <h2>Η σύντομη απάντηση.</h2>
+          <div class="reading-intro-answer"><p><strong>Το p-value είναι η πιθανότητα να παρατηρήσεις αποτέλεσμα τόσο ακραίο όσο το δικό σου (ή πιο ακραίο), αν ισχύει η μηδενική υπόθεση και οι παραδοχές του μοντέλου.</strong> Δεν είναι η πιθανότητα να ισχύει η μηδενική υπόθεση, ούτε μέτρο της σημασίας ενός ευρήματος.</p></div>
+          <p>Γι' αυτό η σωστή αναφορά περιλαμβάνει πάντα και το <strong>μέγεθος επίδρασης</strong> (πόσο μεγάλη είναι η διαφορά ή η σχέση) και, όπου γίνεται, ένα <strong>διάστημα εμπιστοσύνης</strong> (πόσο αβέβαιη είναι η εκτίμηση).</p>
+        </section>
+
+        <section id="what-it-is" class="reading-section">
+          <h2>Τι είναι το p-value, με απλά λόγια.</h2>
+          <p>Κάθε στατιστικός έλεγχος ξεκινά από μια <strong>μηδενική υπόθεση</strong>, συνήθως ότι δεν υπάρχει διαφορά ή σχέση. Ο έλεγχος υπολογίζει πόσο παράξενα θα ήταν τα δεδομένα σου αν η μηδενική υπόθεση ίσχυε. Όσο μικρότερο το p-value, τόσο πιο δύσκολα εξηγούνται τα δεδομένα με τη μηδενική υπόθεση.</p>
+          <p>Στις κοινωνικές και εκπαιδευτικές επιστήμες χρησιμοποιείται συχνά το όριο .05, δηλαδή το επίπεδο σημαντικότητας α = .05. Το όριο είναι σύμβαση και όχι φυσικός νόμος. Αυτό που έχει σημασία είναι να το ορίσεις πριν την ανάλυση και να το αναφέρεις.</p>
+          <div class="reading-quote"><span class="reading-quote-mark" aria-hidden="true">“</span><p>Το p-value απαντά στο «πόσο συμβατά είναι τα δεδομένα με την μηδενική υπόθεση;», όχι στο «πόσο σημαντικό είναι το εύρημα;».</p></div>
+        </section>
+
+        <section id="misreadings" class="reading-section">
+          <h2>Τι δεν σημαίνει το p-value.</h2>
+          <p>Οι παρακάτω παρανοήσεις εμφανίζονται συχνά σε εργασίες και ανακοινώσεις αποτελεσμάτων.</p>
+          <div class="reading-table-scroll" tabindex="0" aria-label="Συνηθισμένες παρανοήσεις για το p-value, με οριζόντια κύλιση σε μικρές οθόνες">
+            <table class="reading-table">
+              <thead><tr><th scope="col">Λανθασμένη ερμηνεία</th><th scope="col">Σωστότερη ερμηνεία</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">«Το p = .03 σημαίνει ότι υπάρχει 3% πιθανότητα να ισχύει η μηδενική υπόθεση.»</th><td>Το p-value υπολογίζεται υποθέτοντας ότι η μηδενική υπόθεση ισχύει. Δεν δίνει την πιθανότητα να ισχύει.</td></tr>
+                <tr><th scope="row">«Το p &lt; .05 σημαίνει ότι το εύρημα είναι σημαντικό ή μεγάλο.»</th><td>Η στατιστική σημαντικότητα δεν μετρά το μέγεθος ή την πρακτική αξία. Με μεγάλο δείγμα, ακόμη και μικρές διαφορές βγαίνουν σημαντικές.</td></tr>
+                <tr><th scope="row">«Το p = .07 αποδεικνύει ότι δεν υπάρχει διαφορά.»</th><td>Ένα μη σημαντικό αποτέλεσμα δεν αποδεικνύει την απουσία διαφοράς. Μπορεί να οφείλεται σε μικρό δείγμα ή σε μεγάλη μεταβλητότητα.</td></tr>
+                <tr><th scope="row">«Το p = .001 είναι πιο ισχυρή επίδραση από το p = .04.»</th><td>Το p-value εξαρτάται και από το μέγεθος του δείγματος, οπότε δεν συγκρίνει μεγέθη επίδρασης.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="effect-size" class="reading-section">
+          <h2>Το μέγεθος επίδρασης: πόσο μεγάλο είναι το εύρημα;</h2>
+          <p>Το μέγεθος επίδρασης εκφράζει το μέγεθος της διαφοράς ή της σχέσης, ανεξάρτητα από το πόσα άτομα συμμετείχαν. Ανάλογα με τον έλεγχο χρησιμοποιούνται διαφορετικά μέτρα.</p>
+          <div class="reading-table-scroll" tabindex="0" aria-label="Μέτρα μεγέθους επίδρασης ανά έλεγχο, με οριζόντια κύλιση σε μικρές οθόνες">
+            <table class="reading-table">
+              <thead><tr><th scope="col">Έλεγχος</th><th scope="col">Συνηθισμένο μέτρο</th><th scope="col">Τι εκφράζει</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">t-test</th><td>Cohen's d (ή Hedges' g)</td><td>Διαφορά των μέσων σε μονάδες τυπικής απόκλισης</td></tr>
+                <tr><th scope="row">ANOVA</th><td>η² ή ω²</td><td>Ποσοστό της διακύμανσης που εξηγείται από τον παράγοντα</td></tr>
+                <tr><th scope="row">Συσχέτιση</th><td>r (Pearson) ή ρ (Spearman)</td><td>Ένταση και κατεύθυνση της σχέσης</td></tr>
+                <tr><th scope="row">Παλινδρόμηση</th><td>R² και συντελεστές β</td><td>Ποσοστό διακύμανσης που εξηγεί το μοντέλο</td></tr>
+                <tr><th scope="row">Χ² ανεξαρτησίας</th><td>Cramér's V ή φ, odds ratio</td><td>Ένταση της σχέσης κατηγορικών μεταβλητών</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Για το d χρησιμοποιούνται συχνά τα όρια του Cohen (0,2 μικρό, 0,5 μέτριο, 0,8 μεγάλο). Είναι συμβατικά και ενδεικτικά. Το τι θεωρείται «μεγάλη» επίδραση εξαρτάται από το πεδίο έρευνας και από όσα έχουν βρει προηγούμενες μελέτες.</p>
+        </section>
+
+        <section id="example" class="reading-section">
+          <h2>Υποθετικό παράδειγμα: η ίδια διαφορά, δύο διαφορετικές εικόνες.</h2>
+          <p>Έστω ότι συγκρίνεις τη βαθμολογία ικανοποίησης (κλίμακα 1–5) ανάμεσα σε δύο ανεξάρτητες ομάδες με 60 συμμετέχοντες η καθεμία. Τα νούμερα είναι επινοημένα και στόχο έχουν την εξήγηση.</p>
+          <div class="reading-steps">
+            <div class="reading-step"><span>Α</span><div><h3>Ο έλεγχος</h3><p>Ο έλεγχος t ανεξάρτητων δειγμάτων δίνει t(118) = 2,08 και p = ,040. Με βάση το όριο .05, το αποτέλεσμα είναι στατιστικά σημαντικό.</p></div></div>
+            <div class="reading-step"><span>Β</span><div><h3>Το μέγεθος επίδρασης</h3><p>Το Cohen's d είναι 0,38, δηλαδή μικρή προς μέτρια διαφορά. Το 95% διάστημα εμπιστοσύνης του d είναι περίπου από 0,02 έως 0,74.</p></div></div>
+            <div class="reading-step"><span>Γ</span><div><h3>Η ερμηνεία</h3><p>Η διαφορά υπάρχει στο δείγμα, αλλά η εκτίμηση είναι ανακριβής: το διάστημα εκτείνεται από πρακτικά ασήμαντη έως αρκετά μεγάλη επίδραση. Μια τέτοια διατύπωση είναι πιο τίμια από το «βρέθηκε σημαντική διαφορά».</p></div></div>
+          </div>
+          <p>Αν το ίδιο d εμφανιζόταν σε δείγμα 2.000 ατόμων, το p-value θα ήταν πολύ μικρότερο, αλλά η διαφορά θα παρέμενε μικρή. Το μέγεθος δείγματος αλλάζει το p-value, όχι το πόσο μεγάλη είναι η διαφορά.</p>
+        </section>
+
+        <section id="reporting" class="reading-section">
+          <h2>Πώς το γράφεις στην εργασία σου.</h2>
+          <p>Η μορφή αναφοράς στο πρότυπο APA 7 περιλαμβάνει τον έλεγχο, τους βαθμούς ελευθερίας, την τιμή του ελέγχου, το p-value και το μέγεθος επίδρασης. Για το παράδειγμα της προηγούμενης ενότητας:</p>
+          <div class="reading-tip"><strong>Η ομάδα Α (Μ = 3,9, ΤΑ = 0,8) είχε υψηλότερη ικανοποίηση από την ομάδα Β (Μ = 3,6, ΤΑ = 0,8), t(118) = 2,08, p = ,040, d = 0,38, 95% ΔΕ [0,02, 0,74].</strong></div>
+          <ul class="reading-editorial-list">
+            <li>Ανάφερε το ακριβές p-value (π.χ. p = ,040) και όχι μόνο «p &lt; .05». Όταν είναι πολύ μικρό, γράφε p &lt; ,001 αντί για p = ,000.</li>
+            <li>Ανάφερε πάντα τα περιγραφικά μεγέθη (μέσους όρους, τυπικές αποκλίσεις, μεγέθη ομάδων).</li>
+            <li>Εξήγησε με λέξεις τι σημαίνει το εύρημα για το ερευνητικό σου ερώτημα.</li>
+            <li>Αν έκανες πολλούς ελέγχους, ανάφερε αν και πώς διόρθωσες το επίπεδο σημαντικότητας.</li>
+          </ul>
+        </section>
+
+        <section id="questions" class="reading-section reading-faq">
+          <h2>Μερικές απορίες πριν ξεκινήσεις.</h2>
+          <details><summary>Τι σημαίνει «στατιστικά σημαντικό»;</summary><p>Σημαίνει ότι το p-value είναι μικρότερο από το επίπεδο α που όρισες εκ των προτέρων. Δεν σημαίνει ότι το εύρημα είναι σημαντικό, μεγάλο ή πρακτικά χρήσιμο.</p></details>
+          <details><summary>Τι κάνω αν το p-value είναι λίγο πάνω από .05;</summary><p>Ανάφερέ το όπως είναι και μην το «βελτιώνεις» αλλάζοντας έλεγχο ή αφαιρώντας παρατηρήσεις χωρίς λόγο. Συζήτησε το μέγεθος επίδρασης και το διάστημα εμπιστοσύνης, και σημείωσε το μέγεθος δείγματος ως περιορισμό.</p></details>
+          <details><summary>Χρειάζομαι μέγεθος επίδρασης ακόμη και όταν το αποτέλεσμα δεν είναι σημαντικό;</summary><p>Ναι. Βοηθά τον αναγνώστη να καταλάβει αν το δείγμα απλώς δεν είχε αρκετή ισχύ ή αν η επίδραση είναι πράγματι πολύ μικρή.</p></details>
+          <details><summary>Τι είναι το διάστημα εμπιστοσύνης;</summary><p>Είναι ένα εύρος τιμών που προκύπτει από τα δεδομένα και δείχνει την ακρίβεια της εκτίμησης. Ένα 95% διάστημα εμπιστοσύνης δεν σημαίνει ότι υπάρχει 95% πιθανότητα η πραγματική τιμή να βρίσκεται μέσα σε αυτό για το συγκεκριμένο δείγμα. Περιγράφει τη μακροχρόνια απόδοση της διαδικασίας εκτίμησης.</p></details>
+        </section>
+
+        <section id="related" class="reading-section">
+          <h2>Συνέχισε με αυτούς τους οδηγούς.</h2>
+          <ul class="reading-editorial-list">
+            <li><a href="/articles/pion-statistiko-test-na-epilexo"><strong>Ποιο στατιστικό τεστ να επιλέξω;</strong></a> — πριν ερμηνεύσεις το αποτέλεσμα, βεβαιώσου ότι επέλεξες σωστό έλεγχο.</li>
+            <li><a href="/articles/erotimatologio-kai-megethos-deigmatos"><strong>Ερωτηματολόγιο και μέγεθος δείγματος</strong></a> — γιατί το μέγεθος δείγματος καθορίζει την ισχύ του ελέγχου.</li>
+            <li><a href="/articles/apa-7-vivliografikes-anaferes"><strong>APA 7: βιβλιογραφικές αναφορές</strong></a> — σωστή μορφή αναφοράς και για τις πηγές σου.</li>
+          </ul>
+        </section>
+
+        <section id="sources" class="reading-section reading-sources">
+          <p class="reading-overline">ΤΕΚΜΗΡΙΩΣΗ</p>
+          <h2>Πηγές και περαιτέρω ανάγνωση.</h2>
+          <ol>
+            <li><a href="https://www.tandfonline.com/doi/full/10.1080/00031305.2016.1154108" target="_blank" rel="noopener noreferrer">Wasserstein &amp; Lazar (2016). The ASA Statement on p-Values: Context, Process, and Purpose. <em>The American Statistician</em></a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3444174/" target="_blank" rel="noopener noreferrer">Sullivan &amp; Feinn (2012). Using Effect Size—or Why the P Value Is Not Enough. <em>Journal of Graduate Medical Education</em></a></li>
+            <li>Cohen, J. (1988). <em>Statistical Power Analysis for the Behavioral Sciences</em> (2nd ed.). Lawrence Erlbaum.</li>
+            <li>American Psychological Association. (2020). <em>Publication manual of the American Psychological Association</em> (7th ed.), ενότητα για τα στατιστικά στοιχεία.</li>
+          </ol>
+        </section>
+
+        <div class="reading-next-step">
+          <div><p class="reading-overline">ΣΧΕΤΙΚΗ ΥΠΗΡΕΣΙΑ</p><h2>Χρειάζεσαι καθοδήγηση στη στατιστική ανάλυση;</h2><p>Μάθε πώς μπορούμε να υποστηρίξουμε την επιλογή ελέγχων, την οργάνωση δεδομένων και την ερμηνεία αποτελεσμάτων.</p></div>
+          <a href="/statistiki-analysi">Στατιστική Ανάλυση SPSS &amp; Jamovi <span class="arrow" aria-hidden="true"></span></a>
+        </div>
+        <div class="reading-back"><a href="/articles"><span class="arrow arrow--left" aria-hidden="true"></span>Επιστροφή στους Οδηγούς</a></div>
+      </article>
+    </div>
+  </main>
+
+  <footer id="footer-contact" class="site-footer">
+    <div class="site-footer__container"><div class="site-footer__main">
+      <div class="site-footer__brand"><a href="/" class="site-footer__logo" aria-label="Academic Help - Αρχική">academic<span>help</span></a><p>Εξειδικευμένη ακαδημαϊκή καθοδήγηση και ερευνητική υποστήριξη, εξ ολοκλήρου online.</p><span class="site-footer__location">Ελλάδα &amp; Κύπρος</span></div>
+      <div class="site-footer__contact"><h3>Επικοινωνία</h3><a href="mailto:academyhelpcenter@gmail.com">academyhelpcenter@gmail.com</a><a href="tel:+306972410370">+30 697 241 0370</a></div>
+    </div><div class="site-footer__bottom"><p>© 2026 Academic Help. All rights reserved.</p><div class="site-footer__links"><a href="/articles">Οδηγοί</a><a href="/privacy-policy">Πολιτική Απορρήτου</a><a href="https://www.instagram.com/academyhelpcenter/" target="_blank" rel="noopener noreferrer">Instagram</a></div></div></div>
+  </footer>
+</body>
+</html>

@@ -36,6 +36,7 @@
 
     <!-- Stylesheets -->
     <link rel="stylesheet" href="/assets/css/navigation.css">
+    <link rel="stylesheet" href="/assets/css/arrows.css">
     <link rel="stylesheet" href="/assets/css/footer.css">
     <link rel="stylesheet" href="/assets/css/articles.css">
 
@@ -124,7 +125,6 @@
 
                 <a class="site-nav__cta" href="/#contact">
                     Πάρε προσφορά
-                    <span aria-hidden="true">↗</span>
                 </a>
 
             </div>
@@ -214,7 +214,7 @@
                         <span class="kh-figure-right">J</span>
 
                         <span class="kh-art-caption">
-                            ΔΥΟ ΕΡΓΑΛΕΙΑ · ΜΙΑ ΕΡΕΥΝΗΤΙΚΗ ΑΝΑΓΚΗ
+                            ΔΥΟ ΕΡΓΑΛΕΙΑ / ΜΙΑ ΕΡΕΥΝΗΤΙΚΗ ΑΝΑΓΚΗ
                         </span>
 
                         <span class="kh-art-ring kh-art-ring-a"></span>
@@ -251,7 +251,7 @@
                         <div class="kh-feature-foot">
                             <a href="/articles/spss-vs-jamovi">
                                 Διάβασε τον πλήρη οδηγό
-                                <span aria-hidden="true">↗</span>
+                                <span class="arrow" aria-hidden="true"></span>
                             </a>
                         </div>
 
@@ -262,98 +262,135 @@
         </section>
 
         <!-- ====================================== -->
-        <!-- TOPIC CATEGORIES -->
+        <!-- GUIDES BY TOPIC -->
         <!-- ====================================== -->
 
-        <section
-            class="kh-topics"
-            id="topics"
-            aria-labelledby="kh-topics-title"
-        >
+        <section class="kh-library" id="topics" aria-labelledby="kh-library-title">
             <div class="kh-shell">
 
-                <div
-                    class="kh-section-divider"
-                    aria-hidden="true"
-                ></div>
+                <div class="kh-section-divider" aria-hidden="true"></div>
 
-                <!-- Topics Introduction -->
-                <div class="kh-topics-intro">
-
-                    <h2 id="kh-topics-title">
+                <div class="kh-library-intro">
+                    <h2 id="kh-library-title">
                         Τι θέλεις να<br>
                         <em>κατανοήσεις καλύτερα;</em>
                     </h2>
-
                     <p>
-                        Οι επόμενοι οδηγοί μας οργανώνονται
-                        γύρω από πραγματικά ερωτήματα
-                        φοιτητών και ερευνητών.
+                        Οι οδηγοί μας οργανώνονται γύρω από πραγματικά
+                        ερωτήματα φοιτητών και ερευνητών.
                     </p>
-
                 </div>
 
-                <!-- Topics Grid -->
-                <div class="kh-topics-grid">
-
-                    <!-- Statistics -->
-                    <article class="kh-topic kh-topic-navy">
-
-                        <h3>
-                            Στατιστική<br>
-                            ανάλυση
-                        </h3>
-
-                        <p>
-                            Εργαλεία, έλεγχοι υποθέσεων
-                            και σωστή ερμηνεία δεδομένων.
-                        </p>
-
-                        <span class="kh-topic-status">
-                            1 διαθέσιμος οδηγός
-                        </span>
-
-                    </article>
-
-                    <!-- Research Methodology -->
-                    <article class="kh-topic kh-topic-cream">
-
-                        <h3>
-                            Ερευνητική<br>
-                            μεθοδολογία
-                        </h3>
-
-                        <p>
-                            Ερευνητικά ερωτήματα, δείγμα,
-                            σχεδιασμός και τεκμηρίωση.
-                        </p>
-
-                        <span class="kh-topic-status">
-                            Σύντομα νέοι οδηγοί
-                        </span>
-
-                    </article>
-
-                    <!-- Academic Writing -->
-                    <article class="kh-topic kh-topic-pink">
-
-                        <h3>
-                            Ακαδημαϊκή<br>
-                            γραφή
-                        </h3>
-
-                        <p>
-                            Δομή, βιβλιογραφικές αναφορές
-                            και σαφής παρουσίαση επιχειρημάτων.
-                        </p>
-
-                        <span class="kh-topic-status">
-                            Σύντομα νέοι οδηγοί
-                        </span>
-
-                    </article>
-
+                <div class="kh-library-list">
+                    <div class="kh-cat">
+                        <div class="kh-cat-head">
+                            <span class="kh-cat-count">3 οδηγοί</span>
+                            <h3>Στατιστική ανάλυση</h3>
+                            <p>Εργαλεία, έλεγχοι υποθέσεων και σωστή ερμηνεία δεδομένων.</p>
+                        </div>
+                        <ul class="kh-cat-list">
+                            <li>
+                                <a class="kh-row" href="/articles/spss-vs-jamovi">
+                                    <span class="kh-row-num" aria-hidden="true">01</span>
+                                    <span class="kh-row-body">
+                                        <strong>SPSS ή Jamovi; Ποιο εργαλείο να επιλέξω;</strong>
+                                        <span>Δυνατότητες, κόστος και ροές εργασίας, με πρακτικό παράδειγμα.</span>
+                                    </span>
+                                    <span class="kh-row-arrow" aria-hidden="true"><span class="arrow"></span></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="kh-row" href="/articles/pion-statistiko-test-na-epilexo">
+                                    <span class="kh-row-num" aria-hidden="true">02</span>
+                                    <span class="kh-row-body">
+                                        <strong>Ποιο στατιστικό τεστ να επιλέξω;</strong>
+                                        <span>Πίνακας επιλογής για t-test, ANOVA, χ², συσχέτιση και παλινδρόμηση.</span>
+                                    </span>
+                                    <span class="kh-row-arrow" aria-hidden="true"><span class="arrow"></span></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="kh-row" href="/articles/p-value-kai-megethos-epidrasis">
+                                    <span class="kh-row-num" aria-hidden="true">03</span>
+                                    <span class="kh-row-body">
+                                        <strong>Πώς διαβάζω το p-value και το μέγεθος επίδρασης;</strong>
+                                        <span>Τι σημαίνει, τι δεν σημαίνει και πώς το αναφέρεις σωστά.</span>
+                                    </span>
+                                    <span class="kh-row-arrow" aria-hidden="true"><span class="arrow"></span></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="kh-cat">
+                        <div class="kh-cat-head">
+                            <span class="kh-cat-count">2 οδηγοί</span>
+                            <h3>Ερευνητική μεθοδολογία</h3>
+                            <p>Ερευνητικά ερωτήματα, δείγμα, σχεδιασμός και τεκμηρίωση.</p>
+                        </div>
+                        <ul class="kh-cat-list">
+                            <li>
+                                <a class="kh-row" href="/articles/posotiki-i-poiotiki-ereyna">
+                                    <span class="kh-row-num" aria-hidden="true">04</span>
+                                    <span class="kh-row-body">
+                                        <strong>Ποσοτική ή ποιοτική έρευνα;</strong>
+                                        <span>Κριτήρια επιλογής μεθόδου με βάση το ερευνητικό ερώτημα.</span>
+                                    </span>
+                                    <span class="kh-row-arrow" aria-hidden="true"><span class="arrow"></span></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="kh-row" href="/articles/erotimatologio-kai-megethos-deigmatos">
+                                    <span class="kh-row-num" aria-hidden="true">05</span>
+                                    <span class="kh-row-body">
+                                        <strong>Ερωτηματολόγιο και μέγεθος δείγματος</strong>
+                                        <span>Σχεδιασμός ερωτηματολογίου και υπολογισμός δείγματος.</span>
+                                    </span>
+                                    <span class="kh-row-arrow" aria-hidden="true"><span class="arrow"></span></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="kh-cat">
+                        <div class="kh-cat-head">
+                            <span class="kh-cat-count">3 οδηγοί</span>
+                            <h3>Ακαδημαϊκή γραφή</h3>
+                            <p>Δομή, βιβλιογραφικές αναφορές και σαφής παρουσίαση επιχειρημάτων.</p>
+                        </div>
+                        <ul class="kh-cat-list">
+                            <li>
+                                <a class="kh-row" href="/articles/domi-ptyxiakis-ergasias">
+                                    <span class="kh-row-num" aria-hidden="true">06</span>
+                                    <span class="kh-row-body">
+                                        <strong>Η δομή μιας πτυχιακής εργασίας</strong>
+                                        <span>Τι περιλαμβάνει κάθε κεφάλαιο και με ποια σειρά γράφεται.</span>
+                                    </span>
+                                    <span class="kh-row-arrow" aria-hidden="true"><span class="arrow"></span></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="kh-row" href="/articles/apa-7-vivliografikes-anaferes">
+                                    <span class="kh-row-num" aria-hidden="true">07</span>
+                                    <span class="kh-row-body">
+                                        <strong>APA 7: βιβλιογραφικές αναφορές</strong>
+                                        <span>Παραπομπές και βιβλιογραφία για κάθε είδος πηγής.</span>
+                                    </span>
+                                    <span class="kh-row-arrow" aria-hidden="true"><span class="arrow"></span></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="kh-row" href="/articles/paroysiasi-ptyxiakis-stin-epitropi">
+                                    <span class="kh-row-num" aria-hidden="true">08</span>
+                                    <span class="kh-row-body">
+                                        <strong>Πώς παρουσιάζω την πτυχιακή μου στην επιτροπή</strong>
+                                        <span>Δομή, διαφάνειες, χρόνος και ερωτήσεις επιτροπής.</span>
+                                    </span>
+                                    <span class="kh-row-arrow" aria-hidden="true"><span class="arrow"></span></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
+
             </div>
         </section>
 
@@ -424,7 +461,7 @@
                     <!-- CTA Button -->
                     <a class="kh-cta-button" href="/#contact">
                         Συζήτησε μαζί μας
-                        <span aria-hidden="true">↗</span>
+                        <span class="arrow" aria-hidden="true"></span>
                     </a>
 
                 </div>

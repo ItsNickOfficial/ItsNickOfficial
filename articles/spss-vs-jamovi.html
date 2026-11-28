@@ -17,9 +17,11 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/MainPageLogo.png" type="image/png">
   <link rel="stylesheet" href="/assets/css/navigation.css">
+    <link rel="stylesheet" href="/assets/css/arrows.css">
   <link rel="stylesheet" href="/assets/css/footer.css">
   <link rel="stylesheet" href="/assets/css/article-reading.css">
   <script src="/assets/js/navigation.js" defer></script>
+  <script src="/assets/js/article-toc.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -59,7 +61,8 @@
   }
   </script>
 </head>
-<body class="reading-page">
+<body class="reading-page reading-page--clean">
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
   <a class="reading-skip" href="#main-content">Μετάβαση στο άρθρο</a>
   <nav class="site-nav" aria-label="Κύρια πλοήγηση">
     <div class="site-nav__inner">
@@ -70,7 +73,7 @@
         <a class="site-nav__link" href="/#services">Υπηρεσίες</a>
         <a class="site-nav__link is-current" href="/articles">Οδηγοί</a>
         <a class="site-nav__link" href="/#footer-contact">Επικοινωνία</a>
-        <a class="site-nav__cta" href="/#contact">Πάρε προσφορά <span aria-hidden="true">↗</span></a>
+        <a class="site-nav__cta" href="/#contact">Πάρε προσφορά</a>
       </div>
     </div>
   </nav>
@@ -78,27 +81,34 @@
   <main id="main-content">
     <header class="reading-hero">
       <div class="reading-shell">
-        <div class="reading-masthead"><span>ACADEMIC HELP / JOURNAL</span><span>RESEARCH NOTES · METHODS</span></div>
+        <div class="reading-masthead"><span>ACADEMIC HELP / JOURNAL</span><span>RESEARCH NOTES / METHODS</span></div>
         <nav class="reading-breadcrumb" aria-label="Breadcrumb">
           <a href="/">Αρχική</a><span aria-hidden="true">/</span><a href="/articles">Οδηγοί</a><span aria-hidden="true">/</span><span aria-current="page">SPSS ή Jamovi</span>
         </nav>
         <div class="reading-hero-layout">
           <div class="reading-hero-copy">
-            <p class="reading-kicker">ΣΤΑΤΙΣΤΙΚΗ ΑΝΑΛΥΣΗ <span aria-hidden="true">/</span> ΕΠΙΛΟΓΗ ΕΡΓΑΛΕΙΟΥ</p>
             <h1>SPSS ή <em>Jamovi;</em><span>Ποιο να επιλέξω για την έρευνά μου;</span></h1>
             <p class="reading-deck">Δύο δημοφιλή εργαλεία, πολλές κοινές δυνατότητες και μία ουσιαστική απόφαση: ποιο ταιριάζει καλύτερα στα δεδομένα, τη μεθοδολογία και τις απαιτήσεις της εργασίας σου;</p>
-            <div class="reading-byline"><span>Από την ομάδα Academic Help</span><span class="reading-byline-divider" aria-hidden="true"></span><time datetime="2026-11-22">22 Νοεμβρίου 2026</time></div>
-          </div>
-          <div class="reading-cover" aria-label="Τυπογραφική σύνθεση SPSS έναντι Jamovi">
-            <div class="reading-cover-title"><span>SPSS</span><i>vs</i><span>jamovi</span></div>
-            <div class="reading-cover-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-            <div class="reading-cover-bottom">Η ΣΩΣΤΗ ΜΕΘΟΔΟΣ ΕΙΝΑΙ ΠΙΟ ΣΗΜΑΝΤΙΚΗ ΑΠΟ ΤΟ ΛΟΓΙΣΜΙΚΟ.</div>
+            <div class="reading-byline"><span>6 λεπτά ανάγνωσης</span></div>
           </div>
         </div>
       </div>
     </header>
 
     <div class="reading-shell reading-main-layout">
+      <details class="reading-toc-mobile">
+        <summary>Σε αυτόν τον οδηγό</summary>
+        <nav class="reading-toc" aria-label="Περιεχόμενα άρθρου">
+            <a href="#quick-answer">Η σύντομη απάντηση</a>
+            <a href="#overview">Τι είναι τα δύο εργαλεία</a>
+            <a href="#comparison">Πίνακας σύγκρισης</a>
+            <a href="#case-study">Πρακτικό παράδειγμα</a>
+            <a href="#decision">Ποιο να διαλέξεις</a>
+            <a href="#mistakes">Συχνά λάθη</a>
+            <a href="#questions">Συχνές ερωτήσεις</a>
+            <a href="#sources">Πηγές</a>
+          </nav>
+      </details>
       <aside class="reading-sidebar" aria-label="Περιεχόμενα άρθρου">
         <div class="reading-sidebar-sticky">
           <p class="reading-sidebar-label">ΣΕ ΑΥΤΟΝ ΤΟΝ ΟΔΗΓΟ</p>
@@ -112,7 +122,6 @@
             <a href="#questions">Συχνές ερωτήσεις</a>
             <a href="#sources">Πηγές</a>
           </nav>
-          <div class="reading-sidebar-note">Εκπαιδευτικό περιεχόμενο για φοιτητές και ερευνητές.</div>
         </div>
       </aside>
 
@@ -140,7 +149,7 @@
             <table class="reading-table">
               <thead><tr><th scope="col">Κριτήριο</th><th scope="col">IBM SPSS Statistics</th><th scope="col">jamovi</th></tr></thead>
               <tbody>
-                <tr><th scope="row">Κόστος</th><td>Απαιτεί άδεια· ενδέχεται να παρέχεται μέσω πανεπιστημίου.</td><td>Δωρεάν desktop εφαρμογή ανοικτού κώδικα.</td></tr>
+                <tr><th scope="row">Κόστος</th><td>Απαιτεί άδεια, ενδέχεται να παρέχεται μέσω πανεπιστημίου.</td><td>Δωρεάν desktop εφαρμογή ανοικτού κώδικα.</td></tr>
                 <tr><th scope="row">Πρώτη επαφή</th><td>Γραφικό περιβάλλον με μεγάλο εύρος επιλογών.</td><td>Απλά μενού και άμεση ενημέρωση αποτελεσμάτων.</td></tr>
                 <tr><th scope="row">Συνηθισμένοι έλεγχοι</th><td>Περιγραφικά, t-test, ANOVA, συσχέτιση, παλινδρόμηση κ.ά.</td><td>Περιγραφικά, t-test, ANOVA, συσχέτιση, παλινδρόμηση κ.ά.</td></tr>
                 <tr><th scope="row">Πρόσθετες αναλύσεις</th><td>Εξαρτώνται από έκδοση, modules και άδεια.</td><td>Μέσω της βιβλιοθήκης modules και της R.</td></tr>
@@ -195,7 +204,7 @@
         <section id="sources" class="reading-section reading-sources">
           <p class="reading-overline">ΤΕΚΜΗΡΙΩΣΗ</p>
           <h2>Επίσημες πηγές και περαιτέρω ανάγνωση.</h2>
-          <p>Ο οδηγός βασίζεται στην επίσημη τεκμηρίωση των δύο προϊόντων. Οι λειτουργίες και οι εμπορικοί όροι μπορεί να αλλάζουν· έλεγξε τις αντίστοιχες σελίδες πριν αποφασίσεις.</p>
+          <p>Ο οδηγός βασίζεται στην επίσημη τεκμηρίωση των δύο προϊόντων. Οι λειτουργίες και οι εμπορικοί όροι μπορεί να αλλάζουν, έλεγξε τις αντίστοιχες σελίδες πριν αποφασίσεις.</p>
           <ol>
             <li><a href="https://www.ibm.com/products/spss-statistics" target="_blank" rel="noopener noreferrer">IBM — SPSS Statistics: επισκόπηση και επιλογές αδειοδότησης</a></li>
             <li><a href="https://www.ibm.com/products/spss-statistics/commercial-editions" target="_blank" rel="noopener noreferrer">IBM — SPSS Statistics: εκδόσεις και διαθέσιμες δυνατότητες</a></li>
@@ -203,14 +212,13 @@
             <li><a href="https://www.jamovi.org/faq.html" target="_blank" rel="noopener noreferrer">jamovi — FAQ: άδειες, αρχεία SPSS και modules</a></li>
             <li><a href="https://docs.jamovi.org/usermanual/um_6_jamovi_and_R.html" target="_blank" rel="noopener noreferrer">jamovi Documentation — Συνδυασμός jamovi και R</a></li>
           </ol>
-          <p class="reading-source-note">Τελευταία επιμέλεια: <time datetime="2026-11-22">22 Νοεμβρίου 2026</time>. Το περιεχόμενο έχει ενημερωτικό χαρακτήρα και δεν υποκαθιστά τις οδηγίες του επιβλέποντα ή τη μεθοδολογική αξιολόγηση της εκάστοτε έρευνας.</p>
         </section>
 
         <div class="reading-next-step">
           <div><p class="reading-overline">ΣΧΕΤΙΚΗ ΥΠΗΡΕΣΙΑ</p><h2>Χρειάζεσαι καθοδήγηση στη στατιστική ανάλυση;</h2><p>Μάθε πώς μπορούμε να υποστηρίξουμε την επιλογή ελέγχων, την οργάνωση δεδομένων και την ερμηνεία αποτελεσμάτων.</p></div>
-          <a href="/statistiki-analysi">Στατιστική Ανάλυση SPSS &amp; Jamovi <span aria-hidden="true">↗</span></a>
+          <a href="/statistiki-analysi">Στατιστική Ανάλυση SPSS &amp; Jamovi <span class="arrow" aria-hidden="true"></span></a>
         </div>
-        <div class="reading-back"><a href="/articles">← Επιστροφή στους Οδηγούς</a></div>
+        <div class="reading-back"><a href="/articles"><span class="arrow arrow--left" aria-hidden="true"></span>Επιστροφή στους Οδηγούς</a></div>
       </article>
     </div>
   </main>

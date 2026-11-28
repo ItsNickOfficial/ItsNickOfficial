@@ -733,3 +733,228 @@ body.reading-page {
     margin-left: 0;
     flex-shrink: 0;
 }
+/* =========================================
+   CLEAN READING LAYOUT
+   Enabled with <body class="reading-page reading-page--clean">
+   White page, quiet hero, TOC rail, progress bar, mobile TOC.
+   ========================================= */
+body.reading-page--clean {
+  --read-paper: #f6f8fc;        /* callout surfaces */
+  --read-paper-light: #f6f8fc;
+  --read-warm: #eef2fa;
+  --read-line: #e0e4ed;
+  --read-muted: #5b6578;
+  --read-taupe: #64718a;
+  background: #ffffff;
+}
+
+/* ---- Hero ---- */
+.reading-page--clean .reading-hero {
+  background: #ffffff;
+  border-bottom: 1px solid var(--read-line);
+  padding: 20px 0 56px;
+}
+.reading-page--clean .reading-masthead { display: none; }
+.reading-page--clean .reading-breadcrumb { margin: 8px 0 44px; }
+.reading-page--clean .reading-hero-layout {
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 64px;
+  align-items: center;
+}
+.reading-page--clean .reading-hero h1 {
+  font-size: clamp(38px, 4.2vw, 58px);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+  font-weight: 800;
+  margin: 22px 0 20px;
+}
+.reading-page--clean .reading-hero h1 > span {
+  font-size: clamp(21px, 2.1vw, 28px);
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+  margin-top: 14px;
+  color: var(--read-taupe);
+}
+.reading-page--clean .reading-deck { font-size: 17px; line-height: 1.8; max-width: 620px; }
+.reading-page--clean .reading-byline { margin-top: 26px; }
+.reading-page--clean .reading-cover {
+  min-height: 300px;
+  background: #0f1b3d;
+  border: 0;
+  color: #ffffff;
+}
+.reading-page--clean .reading-cover-top,
+.reading-page--clean .reading-cover-bottom { color: #aeb8d0; border-color: #2a3a63; }
+.reading-page--clean .reading-cover-title { transform: none; font-size: clamp(64px, 6vw, 88px); color: #ffffff; }
+.reading-page--clean .reading-cover-bars span { background: #ff3d8b; }
+.reading-page--clean .reading-cover-bars { opacity: 1; height: 38px; }
+
+/* ---- Layout ---- */
+.reading-page--clean .reading-main-layout {
+  grid-template-columns: 230px minmax(0, 760px);
+  gap: 96px;
+  padding-top: 64px;
+  justify-content: start;
+}
+.reading-page--clean .reading-article { padding: 0; }
+
+/* Fewer rules, more air */
+.reading-page--clean .reading-section {
+  border-bottom: 0;
+  padding-bottom: 0;
+  margin-bottom: 72px;
+}
+.reading-page--clean .reading-intro-answer { background: var(--read-paper); border-left-width: 3px; }
+.reading-page--clean .reading-tip,
+.reading-page--clean .reading-choice { background: var(--read-paper); border-color: #e8ecf4; }
+.reading-page--clean .reading-quote { background: var(--read-paper); border-top: 0; }
+.reading-page--clean .reading-quote-mark { color: #c3cce0; }
+.reading-page--clean .reading-table thead th,
+.reading-page--clean .reading-next-step { background: #eef2fa; }
+.reading-page--clean .reading-article a:not(.reading-next-step a):not(.reading-back a) {
+  text-decoration-color: #ff3d8b;
+  text-decoration-thickness: 1px;
+}
+
+/* ---- TOC rail ---- */
+.reading-page--clean .reading-sidebar-sticky { border-top: 0; padding-top: 0; }
+.reading-page--clean .reading-sidebar-label { margin-bottom: 18px; }
+.reading-page--clean .reading-toc {
+  gap: 0;
+  border-left: 1px solid var(--read-line);
+}
+.reading-page--clean .reading-toc a {
+  display: block;
+  margin-left: -1px;
+  padding: 8px 0 8px 18px;
+  border-left: 2px solid transparent;
+  color: var(--read-taupe);
+  text-decoration: none;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+.reading-page--clean .reading-toc a:hover { color: var(--read-navy); text-decoration: none; }
+.reading-page--clean .reading-toc a.is-active {
+  color: var(--read-navy);
+  font-weight: 700;
+  border-left-color: var(--read-pink);
+}
+.reading-page--clean .reading-sidebar-note { border-top: 0; padding-top: 0; margin-top: 32px; }
+
+/* ---- Reading progress ---- */
+.reading-progress {
+  position: fixed;
+  top: 78px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 9000;
+  background: transparent;
+  pointer-events: none;
+}
+.reading-progress span {
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: var(--read-pink);
+  transform-origin: left center;
+  transform: scaleX(var(--read-progress, 0));
+}
+
+/* ---- Mobile TOC ---- */
+.reading-toc-mobile { display: none; }
+
+@media (max-width: 1050px) {
+  .reading-progress { top: 70px; }
+  .reading-page--clean .reading-hero-layout { grid-template-columns: minmax(0, 1fr) 240px; gap: 40px; }
+  .reading-page--clean .reading-main-layout { grid-template-columns: 190px minmax(0, 1fr); gap: 40px; }
+}
+@media (max-width: 760px) {
+  .reading-page--clean .reading-hero-layout { grid-template-columns: 1fr; gap: 32px; }
+  .reading-page--clean .reading-cover { min-height: 200px; }
+  .reading-page--clean .reading-hero { padding-bottom: 40px; }
+  .reading-page--clean .reading-main-layout { padding-top: 0; }
+  .reading-page--clean .reading-section { margin-bottom: 52px; }
+  .reading-toc-mobile {
+    display: block;
+    position: sticky;
+    top: 70px;
+    z-index: 800;
+    margin: 0 -21px 32px;
+    background: #ffffff;
+    border-bottom: 1px solid var(--read-line);
+  }
+  .reading-toc-mobile summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 14px 21px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--read-navy);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .reading-toc-mobile summary::-webkit-details-marker { display: none; }
+  .reading-toc-mobile summary::after { content: "+"; font-size: 18px; font-weight: 400; }
+  .reading-toc-mobile[open] summary::after { content: "–"; }
+  .reading-toc-mobile .reading-toc { padding: 0 21px 18px; border-left: 0; }
+  .reading-toc-mobile .reading-toc a { margin-left: 0; padding: 9px 0 9px 14px; border-left: 2px solid transparent; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reading-page--clean .reading-toc a { transition: none; }
+}
+
+/* ---- Clean layout: navy hero + soft off-white page ---- */
+body.reading-page--clean {
+  --read-paper: #f0f3f9;
+  --read-paper-light: #f0f3f9;
+  background: #fafbfd;
+}
+.reading-page--clean .reading-hero {
+  background: #0f1b3d;
+  border-bottom: 0;
+  padding: 28px 0 64px;
+}
+.reading-page--clean .reading-breadcrumb,
+.reading-page--clean .reading-breadcrumb a { color: #aeb8d0; }
+.reading-page--clean .reading-breadcrumb a:hover { color: #ffffff; }
+.reading-page--clean .reading-breadcrumb [aria-current] { color: #ffffff; }
+.reading-page--clean .reading-kicker { color: #ff82b2; }
+.reading-page--clean .reading-hero h1 { color: #ffffff; }
+.reading-page--clean .reading-hero h1 > span { color: #aeb8d0; }
+.reading-page--clean .reading-deck { color: #c9d2e6; }
+.reading-page--clean .reading-byline { color: #8f9bb8; }
+.reading-page--clean .reading-byline-divider { background: #3a4a75; opacity: 1; }
+.reading-page--clean .reading-cover { background: #192849; }
+.reading-page--clean .reading-cover-top,
+.reading-page--clean .reading-cover-bottom { border-color: #2f4170; }
+.reading-page--clean .reading-main-layout { padding-top: 72px; }
+.reading-page--clean .reading-intro-answer,
+.reading-page--clean .reading-tip,
+.reading-page--clean .reading-choice,
+.reading-page--clean .reading-quote { background: #f0f3f9; }
+.reading-page--clean .reading-table thead th,
+.reading-page--clean .reading-next-step { background: #e8edf7; }
+.reading-toc-mobile { background: #fafbfd; }
+.reading-page--clean .reading-hero h1 { margin-top: 0; }
+
+/* ALIGN HERO WITH TEXT COLUMN + explicit active colour */
+.reading-page--clean .reading-hero-layout { max-width: 1086px; }
+.reading-page--clean .reading-toc a.is-active { border-left-color: #ff3d8b; }
+@media (max-width: 1050px) {
+  .reading-page--clean .reading-hero-layout { max-width: none; }
+}
+
+/* Text-only hero (no cover illustration) */
+.reading-page--clean .reading-hero { padding-bottom: 56px; }
+.reading-page--clean .reading-hero-layout {
+  display: block;
+  max-width: 1086px;
+}
+.reading-page--clean .reading-hero-copy { max-width: 860px; }
+.reading-page--clean .reading-hero h1 { font-size: clamp(36px, 4.6vw, 62px); }
+@media (max-width: 1050px) {
+  .reading-page--clean .reading-hero-layout { max-width: none; }
+}

@@ -72,7 +72,7 @@ document.addEventListener("DOMContentLoaded", () => {
       submitButton.disabled = false;
       submitButton.removeAttribute("aria-busy");
       submitButton.innerHTML =
-        'Αποστολή αιτήματος <span aria-hidden="true">↗</span>';
+        'Αποστολή αιτήματος';
     }
   });
 });
