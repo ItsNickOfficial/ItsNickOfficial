@@ -3,19 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Τι σημαίνει το p-value και γιατί χρειάζεσαι και το μέγεθος επίδρασης | Academic Help</title>
-  <meta name="description" content="Τι σημαίνει πραγματικά το p-value, τι δεν σημαίνει, και πώς το μέγεθος επίδρασης (Cohen's d, η², r) και το διάστημα εμπιστοσύνης συμπληρώνουν την ερμηνεία. Με υποθετικό παράδειγμα και πρότυπο αναφοράς.">
+  <title>p-value και μέγεθος επίδρασης: πώς τα διαβάζω | Academic Help</title>
+  <meta name="description" content="Τι σημαίνει το p-value, τι δεν σημαίνει και πώς το μέγεθος επίδρασης συμπληρώνει την ερμηνεία, με υποθετικό παράδειγμα.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://academic-help.net/articles/p-value-kai-megethos-epidrasis">
+    <meta property="og:image" content="https://academic-help.net/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Academic Help | Ακαδημαϊκή και ερευνητική υποστήριξη">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://academic-help.net/og-image.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+    <link rel="apple-touch-icon" href="/icon-512.png">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Academic Help">
   <meta property="og:locale" content="el_GR">
   <meta property="og:title" content="Τι σημαίνει το p-value και γιατί χρειάζεσαι και το μέγεθος επίδρασης">
   <meta property="og:description" content="Πρακτικός οδηγός ερμηνείας του p-value με μέγεθος επίδρασης, διάστημα εμπιστοσύνης και σωστή αναφορά αποτελεσμάτων.">
   <meta property="og:url" content="https://academic-help.net/articles/p-value-kai-megethos-epidrasis">
-  <meta property="og:image" content="https://academic-help.net/MainPageLogo.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="/MainPageLogo.png" type="image/png">
   <link rel="stylesheet" href="/assets/css/navigation.css">
     <link rel="stylesheet" href="/assets/css/arrows.css">
   <link rel="stylesheet" href="/assets/css/footer.css">
@@ -42,7 +47,14 @@
       },
       "mainEntityOfPage": {
         "@id": "https://academic-help.net/articles/p-value-kai-megethos-epidrasis#webpage"
-      }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://academic-help.net/og-image.png",
+        "width": 1200,
+        "height": 630
+      },
+      "isAccessibleForFree": true
     },
     {
       "@type": "WebPage",
@@ -81,6 +93,53 @@
           "position": 3,
           "name": "p-value και μέγεθος επίδρασης",
           "item": "https://academic-help.net/articles/p-value-kai-megethos-epidrasis"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://academic-help.net/articles/p-value-kai-megethos-epidrasis#faq",
+      "inLanguage": "el-GR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Σε αυτόν τον οδηγό",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Η σύντομη απάντηση Τι είναι το p-value Παρανοήσεις Μέγεθος επίδρασης Παράδειγμα Πώς το αναφέρω Συχνές ερωτήσεις Πηγές"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Τι σημαίνει «στατιστικά σημαντικό»;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Σημαίνει ότι το p-value είναι μικρότερο από το επίπεδο α που όρισες εκ των προτέρων. Δεν σημαίνει ότι το εύρημα είναι σημαντικό, μεγάλο ή πρακτικά χρήσιμο."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Τι κάνω αν το p-value είναι λίγο πάνω από .05;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ανάφερέ το όπως είναι και μην το «βελτιώνεις» αλλάζοντας έλεγχο ή αφαιρώντας παρατηρήσεις χωρίς λόγο. Συζήτησε το μέγεθος επίδρασης και το διάστημα εμπιστοσύνης, και σημείωσε το μέγεθος δείγματος ως περιορισμό."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Χρειάζομαι μέγεθος επίδρασης ακόμη και όταν το αποτέλεσμα δεν είναι σημαντικό;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ναι. Βοηθά τον αναγνώστη να καταλάβει αν το δείγμα απλώς δεν είχε αρκετή ισχύ ή αν η επίδραση είναι πράγματι πολύ μικρή."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Τι είναι το διάστημα εμπιστοσύνης;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Είναι ένα εύρος τιμών που προκύπτει από τα δεδομένα και δείχνει την ακρίβεια της εκτίμησης. Ένα 95% διάστημα εμπιστοσύνης δεν σημαίνει ότι υπάρχει 95% πιθανότητα η πραγματική τιμή να βρίσκεται μέσα σε αυτό για το συγκεκριμένο δείγμα. Περιγράφει τη μακροχρόνια απόδοση της διαδικασίας εκτίμησης."
+          }
         }
       ]
     }

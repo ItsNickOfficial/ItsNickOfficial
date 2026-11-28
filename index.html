@@ -17,6 +17,14 @@
     <meta name="author" content="Academic Help">
 
     <link rel="canonical" href="https://academic-help.net/">
+    <meta property="og:image" content="https://academic-help.net/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Academic Help | Ακαδημαϊκή και ερευνητική υποστήριξη">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://academic-help.net/og-image.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+    <link rel="apple-touch-icon" href="/icon-512.png">
 
     <!-- OPEN GRAPH -->
     <meta property="og:type" content="website">
@@ -30,11 +38,8 @@
     <meta property="og:description"
         content="Ακαδημαϊκή υποστήριξη, βιβλιογραφική έρευνα, στατιστική ανάλυση SPSS & Jamovi και επιστημονική επιμέλεια.">
 
-    <meta property="og:image"
-        content="https://academic-help.net/MainPageLogo.png">
 
     <!-- TWITTER / X -->
-    <meta name="twitter:card" content="summary_large_image">
 
     <meta name="twitter:title"
         content="Βοήθεια για Πτυχιακές & Διπλωματικές | Academic Help">
@@ -42,11 +47,8 @@
     <meta name="twitter:description"
         content="Ακαδημαϊκή και ερευνητική υποστήριξη, στατιστική ανάλυση, βιβλιογραφική έρευνα και επιμέλεια.">
 
-    <meta name="twitter:image"
-        content="https://academic-help.net/MainPageLogo.png">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="MainPageLogo.png" sizes="32x32">
 
     <!-- CSS -->
     <link rel="stylesheet" href="./styles.css">
@@ -78,64 +80,137 @@
     <!-- Schema Markup -->
     <!-- STRUCTURED DATA -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-    "@context": "https://schema.org",
-    "@graph": [
+      "@type": "Organization",
+      "@id": "https://academic-help.net/#organization",
+      "name": "Academic Help",
+      "url": "https://academic-help.net/",
+      "description": "Ακαδημαϊκή και ερευνητική υποστήριξη, στατιστική ανάλυση, βιβλιογραφική έρευνα και επιστημονική επιμέλεια.",
+      "email": "academyhelpcenter@gmail.com",
+      "telephone": [
+        "+306972410370",
+        "+306975534088"
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://academic-help.net/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "areaServed": [
         {
-        "@type": "Organization",
-        "@id": "https://academic-help.net/#organization",
-        "name": "Academic Help",
-        "url": "https://academic-help.net/",
-        "description": "Ακαδημαϊκή και ερευνητική υποστήριξη, στατιστική ανάλυση, βιβλιογραφική έρευνα και επιστημονική επιμέλεια.",
+          "@type": "Country",
+          "name": "Greece"
+        },
+        {
+          "@type": "Country",
+          "name": "Cyprus"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/academyhelpcenter/"
+      ],
+      "image": "https://academic-help.net/og-image.png",
+      "knowsAbout": [
+        "Στατιστική ανάλυση",
+        "SPSS",
+        "Jamovi",
+        "Ερευνητική μεθοδολογία",
+        "Ακαδημαϊκή γραφή",
+        "Πτυχιακές εργασίες",
+        "Διπλωματικές εργασίες"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
         "email": "academyhelpcenter@gmail.com",
-        "telephone": [
-            "+306972410370",
-            "+306975534088"
-        ],
-        "logo": {
-            "@type": "ImageObject",
-            "url": "https://academic-help.net/MainPageLogo.png"
-        },
+        "telephone": "+306972410370",
         "areaServed": [
-            {
-            "@type": "Country",
-            "name": "Greece"
-            },
-            {
-            "@type": "Country",
-            "name": "Cyprus"
-            }
+          "GR",
+          "CY"
         ],
-        "sameAs": [
-            "https://www.instagram.com/academyhelpcenter/"
+        "availableLanguage": [
+          "el",
+          "en"
         ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://academic-help.net/#website",
+      "url": "https://academic-help.net/",
+      "name": "Academic Help",
+      "inLanguage": "el-GR",
+      "publisher": {
+        "@id": "https://academic-help.net/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://academic-help.net/#webpage",
+      "url": "https://academic-help.net/",
+      "name": "Academic Help | Ακαδημαϊκή & Ερευνητική Υποστήριξη",
+      "inLanguage": "el-GR",
+      "isPartOf": {
+        "@id": "https://academic-help.net/#website"
+      },
+      "about": {
+        "@id": "https://academic-help.net/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://academic-help.net#faq",
+      "inLanguage": "el-GR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Πώς μπορώ να ζητήσω υποστήριξη;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Συμπλήρωσε τη φόρμα επικοινωνίας επιλέγοντας την υπηρεσία που σε ενδιαφέρει και περιγράφοντας τις ανάγκες σου. Θα επικοινωνήσουμε μαζί σου για να συζητήσουμε τα επόμενα βήματα."
+          }
         },
         {
-        "@type": "WebSite",
-        "@id": "https://academic-help.net/#website",
-        "url": "https://academic-help.net/",
-        "name": "Academic Help",
-        "inLanguage": "el-GR",
-        "publisher": {
-            "@id": "https://academic-help.net/#organization"
-        }
+          "@type": "Question",
+          "name": "Πώς διαμορφώνεται το κόστος;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Το κόστος εξαρτάται από το αντικείμενο, την πολυπλοκότητα, τις απαιτήσεις και το χρονοδιάγραμμα. Κάθε αίτημα αξιολογείται ξεχωριστά και λαμβάνεις εξατομικευμένη προσφορά."
+          }
         },
         {
-            "@type": "WebPage",
-            "@id": "https://academic-help.net/#webpage",
-            "url": "https://academic-help.net/",
-            "name": "Academic Help | Ακαδημαϊκή & Ερευνητική Υποστήριξη",
-            "inLanguage": "el-GR",
-            "isPartOf": {
-                "@id": "https://academic-help.net/#website"
-            },
-            "about": {
-                "@id": "https://academic-help.net/#organization"
-            }
+          "@type": "Question",
+          "name": "Ποιες υπηρεσίες προσφέρετε;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Παρέχουμε καθοδήγηση για πτυχιακές, διπλωματικές και εργασίες εξαμήνου, στατιστική ανάλυση με SPSS και Jamovi, καθώς και παρουσιάσεις PowerPoint."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Πώς πραγματοποιείται η συνεργασία;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Η συνεργασία πραγματοποιείται εξ ολοκλήρου online. Οργανώνουμε τα στάδια υποστήριξης και διατηρούμε επικοινωνία για διευκρινίσεις, ανατροφοδότηση και τυχόν προσαρμογές."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Μπορώ να ζητήσω βοήθεια σε συγκεκριμένο στάδιο;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Φυσικά. Μπορείς να ζητήσεις υποστήριξη σε συγκεκριμένα σημεία, όπως η μεθοδολογία, η στατιστική ανάλυση, η βιβλιογραφία, η μορφοποίηση ή η προετοιμασία παρουσίασης."
+          }
         }
-    ]
+      ]
     }
-    </script>
+  ]
+}
+  </script>
 
 
 </head>

@@ -95,7 +95,6 @@ body.reading-page {
   gap: 75px;
   align-items: center;
 }
-.reading-kicker,
 .reading-overline {
   font-size: 11px;
   font-weight: 800;
@@ -103,9 +102,7 @@ body.reading-page {
   color: var(--read-taupe);
   text-transform: uppercase;
 }
-.reading-kicker span {
-  margin: 0 10px;
-}
+
 .reading-hero h1 {
   font-size: clamp(65px, 6vw, 105px);
   line-height: 1;
@@ -146,101 +143,7 @@ body.reading-page {
   color: var(--read-taupe);
   font-weight: 700;
 }
-.reading-byline-divider {
-  width: 24px;
-  height: 1px;
-  background: var(--read-line);
-}
-.reading-cover {
-  min-height: 445px;
-  position: relative;
-  overflow: hidden;
-  background: var(--read-warm);
-  border: 1px solid #cdbfad;
-  padding: 24px 25px 26px;
-  display: flex;
-  flex-direction: column;
-  isolation: isolate;
-}
-.reading-cover::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-      90deg,
-      transparent 49.86%,
-      #0f1b3d14 50%,
-      transparent 50.14%
-    ),
-    repeating-linear-gradient(0deg, transparent 0 44px, #0f1b3d10 45px 46px);
-  opacity: 0.56;
-  z-index: -1;
-}
-.reading-cover-top {
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.13em;
-  color: #474b56;
-  border-bottom: 1px solid #b7a99b;
-  padding-bottom: 16px;
-}
-.reading-cover-title {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  flex: 1;
-  font-family: Georgia, "Times New Roman", serif;
-  font-weight: 600;
-  font-size: clamp(75px, 7vw, 115px);
-  letter-spacing: -0.07em;
-  line-height: 0.95;
-  transform: rotate(-4deg);
-}
-.reading-cover-title i {
-  font-size: 24px;
-  letter-spacing: 0;
-  font-weight: 400;
-  line-height: 1.5;
-}
-.reading-cover-title span:last-child {
-  font-style: italic;
-  font-weight: 400;
-}
-.reading-cover-bars {
-  height: 45px;
-  display: flex;
-  align-items: flex-end;
-  gap: 7px;
-  opacity: 0.82;
-}
-.reading-cover-bars span {
-  display: block;
-  flex: 1;
-  height: 35%;
-  background: var(--read-navy);
-}
-.reading-cover-bars span:nth-child(3n) {
-  height: 75%;
-}
-.reading-cover-bars span:nth-child(4n) {
-  height: 52%;
-}
-.reading-cover-bars span:nth-child(5n) {
-  height: 100%;
-}
-.reading-cover-bottom {
-  font-size: 10px;
-  letter-spacing: 0.11em;
-  font-weight: 800;
-  border-top: 1px solid #b7a99b;
-  margin-top: 20px;
-  padding-top: 15px;
-  color: #474b56;
-}
+
 .reading-main-layout {
   display: grid;
   grid-template-columns: 242px minmax(0, 780px);
@@ -288,14 +191,7 @@ body.reading-page {
   text-decoration: underline;
   text-underline-offset: 5px;
 }
-.reading-sidebar-note {
-  border-top: 1px solid var(--read-line);
-  padding-top: 20px;
-  margin-top: 36px;
-  font-size: 12px;
-  line-height: 1.75;
-  color: var(--read-taupe);
-}
+
 .reading-article {
   min-width: 0;
 }
@@ -421,8 +317,7 @@ body.reading-page {
 .reading-table tbody td {
   color: #3f4652;
 }
-.reading-smallprint,
-.reading-source-note {
+.reading-smallprint {
   font-size: 13px !important;
   color: var(--read-taupe) !important;
 }
@@ -596,9 +491,7 @@ body.reading-page {
     grid-template-columns: 195px minmax(0, 1fr);
     gap: 40px;
   }
-  .reading-cover {
-    min-height: 390px;
-  }
+  
   .reading-hero h1 {
     font-size: clamp(57px, 6vw, 78px);
   }
@@ -633,13 +526,8 @@ body.reading-page {
   .reading-deck {
     font-size: 16px;
   }
-  .reading-cover {
-    min-height: 305px;
-    max-width: 580px;
-  }
-  .reading-cover-title {
-    font-size: clamp(67px, 15vw, 110px);
-  }
+  
+  
   .reading-main-layout {
     display: block;
     padding-top: 40px;
@@ -678,12 +566,8 @@ body.reading-page {
   .reading-hero h1 {
     font-size: 48px;
   }
-  .reading-cover-top {
-    font-size: 8px;
-  }
-  .reading-cover-bottom {
-    font-size: 8px;
-  }
+  
+  
   .reading-step {
     grid-template-columns: 35px 1fr;
     gap: 13px;
@@ -777,17 +661,6 @@ body.reading-page--clean {
 }
 .reading-page--clean .reading-deck { font-size: 17px; line-height: 1.8; max-width: 620px; }
 .reading-page--clean .reading-byline { margin-top: 26px; }
-.reading-page--clean .reading-cover {
-  min-height: 300px;
-  background: #0f1b3d;
-  border: 0;
-  color: #ffffff;
-}
-.reading-page--clean .reading-cover-top,
-.reading-page--clean .reading-cover-bottom { color: #aeb8d0; border-color: #2a3a63; }
-.reading-page--clean .reading-cover-title { transform: none; font-size: clamp(64px, 6vw, 88px); color: #ffffff; }
-.reading-page--clean .reading-cover-bars span { background: #ff3d8b; }
-.reading-page--clean .reading-cover-bars { opacity: 1; height: 38px; }
 
 /* ---- Layout ---- */
 .reading-page--clean .reading-main-layout {
@@ -838,7 +711,6 @@ body.reading-page--clean {
   font-weight: 700;
   border-left-color: var(--read-pink);
 }
-.reading-page--clean .reading-sidebar-note { border-top: 0; padding-top: 0; margin-top: 32px; }
 
 /* ---- Reading progress ---- */
 .reading-progress {
@@ -870,7 +742,7 @@ body.reading-page--clean {
 }
 @media (max-width: 760px) {
   .reading-page--clean .reading-hero-layout { grid-template-columns: 1fr; gap: 32px; }
-  .reading-page--clean .reading-cover { min-height: 200px; }
+  
   .reading-page--clean .reading-hero { padding-bottom: 40px; }
   .reading-page--clean .reading-main-layout { padding-top: 0; }
   .reading-page--clean .reading-section { margin-bottom: 52px; }
@@ -921,15 +793,12 @@ body.reading-page--clean {
 .reading-page--clean .reading-breadcrumb a { color: #aeb8d0; }
 .reading-page--clean .reading-breadcrumb a:hover { color: #ffffff; }
 .reading-page--clean .reading-breadcrumb [aria-current] { color: #ffffff; }
-.reading-page--clean .reading-kicker { color: #ff82b2; }
+
 .reading-page--clean .reading-hero h1 { color: #ffffff; }
 .reading-page--clean .reading-hero h1 > span { color: #aeb8d0; }
 .reading-page--clean .reading-deck { color: #c9d2e6; }
 .reading-page--clean .reading-byline { color: #8f9bb8; }
-.reading-page--clean .reading-byline-divider { background: #3a4a75; opacity: 1; }
-.reading-page--clean .reading-cover { background: #192849; }
-.reading-page--clean .reading-cover-top,
-.reading-page--clean .reading-cover-bottom { border-color: #2f4170; }
+
 .reading-page--clean .reading-main-layout { padding-top: 72px; }
 .reading-page--clean .reading-intro-answer,
 .reading-page--clean .reading-tip,
